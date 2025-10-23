@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+        /* This is where you would put the custom background from the example */
+        background-color: #0D0D0D;
+        background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+    }
+}
+
+@layer components {
+    .gradient-text {
+        /* Custom class for gradient text */
+        @apply bg-gradient-to-r from-brand-orange to-brand-pink text-transparent bg-clip-text;
+    }
+    .card-bg {
+        /* Custom class for the glassmorphism card effect */
+        @apply bg-white/5 backdrop-blur-xl;
+    }
+}
